@@ -23,3 +23,11 @@ Registration is only one part of due diligence. A rego check does not prove owne
 Check before buying a used boat, before the first trip of the season, after transferring registration into a new name, and whenever a renewal notice has been missed. Rules, fees and renewal periods vary across Australia, so owners should follow the requirements of their state or territory maritime authority.
 
 Start with the [Boat Rego Check](https://regocheckaus.com/boat-rego-check/) and confirm the vessel is registered before you launch or buy.
+
+## Trade Plate Check: Dealer Plate Rules, Logbooks and Rego Checks in Australia
+
+A trade plate is not a shortcut around registration. It is a permit for specific business use, with conditions covering who may drive, which vehicle it may be used on, where it may travel and what records must be kept.
+
+Trade plate rules, logbook requirements and enforcement differ by state and territory. A trade plate check can help confirm the plate type and status, but it does not replace checking the vehicle itself through its VIN for PPSR finance, stolen and write-off records, plus a separate rego check.
+
+**Read the full guide:** https://regocheckaus.com/blog/trade-plate-check/
