@@ -31,3 +31,13 @@ A trade plate is not a shortcut around registration. It is a permit for specific
 Trade plate rules, logbook requirements and enforcement differ by state and territory. A trade plate check can help confirm the plate type and status, but it does not replace checking the vehicle itself through its VIN for PPSR finance, stolen and write-off records, plus a separate rego check.
 
 **Read the full guide:** https://regocheckaus.com/blog/trade-plate-check/
+<img width="736" height="920" alt="image-dfbbc7f1" src="https://github.com/user-attachments/assets/c7bea19a-8436-4c38-a492-45f6205f0f7e" />
+## How to Find a Car Year in Australia
+
+An advert may say 2020, the build plate may say December 2019, and the rego record may tell another story. Check the year three ways before you buy: run the number plate through a rego check, decode the 10th character of the 17-character VIN, and read the build and compliance plates (or the RAV entry on newer cars).
+
+Model year, build date and compliance date are not the same, and the difference affects price, insurance, parts and resale.
+
+**Read the full guide:** https://regocheckaus.com/blog/car-year-check/
+
+AusRegoCheck — contact@regocheckaus.com
