@@ -41,3 +41,7 @@ Model year, build date and compliance date are not the same, and the difference 
 **Read the full guide:** https://regocheckaus.com/blog/car-year-check/
 
 AusRegoCheck — contact@regocheckaus.com
+
+## Live on Product Hunt today
+
+AusRegoCheck is live on Product Hunt today (2 January 2027). See the launch: https://www.producthunt.com/posts/ausregocheck and try the free rego check at https://regocheckaus.com/
